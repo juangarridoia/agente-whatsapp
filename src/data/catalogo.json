@@ -1,0 +1,223 @@
+{
+  "categorias": [
+    {
+      "id": "herramientas",
+      "nombre": "Herramientas",
+      "emoji": "🔨",
+      "productos": [
+        {
+          "id": "h1",
+          "nombre": "Taladro percutor 500W",
+          "descripcion": "Taladro eléctrico con función de percusión, mandril 13mm, velocidad variable. Ideal para concreto, madera y metal.",
+          "precio": 850,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "h2",
+          "nombre": "Juego de desarmadores (8 pzas)",
+          "descripcion": "Set profesional con 4 planos y 4 de cruz, mango antideslizante. Acero cromo-vanadio.",
+          "precio": 180,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "h3",
+          "nombre": "Martillo de uña 16 oz",
+          "descripcion": "Martillo carpintero mango de fibra de vidrio, cabeza forjada, equilibrio perfecto para uso diario.",
+          "precio": 145,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "h4",
+          "nombre": "Llave de tuercas ajustable 12\"",
+          "descripcion": "Llave Stilson cromada, apertura máxima 32mm, ideal para plomería y mecánica general.",
+          "precio": 120,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "h5",
+          "nombre": "Nivel de burbuja 60cm",
+          "descripcion": "Nivel de aluminio con 3 burbujas (horizontal, vertical y 45°). Precisión profesional.",
+          "precio": 95,
+          "moneda": "MXN",
+          "disponible": false
+        }
+      ]
+    },
+    {
+      "id": "plomeria",
+      "nombre": "Plomería",
+      "emoji": "🚿",
+      "productos": [
+        {
+          "id": "pl1",
+          "nombre": "Tubo PVC hidráulico 1/2\" (3m)",
+          "descripcion": "Tubo PVC para instalaciones de agua fría, presión nominal 1.0 MPa. Venta por pieza.",
+          "precio": 65,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "pl2",
+          "nombre": "Llave de paso esférica 1/2\"",
+          "descripcion": "Válvula esférica de latón niquelado, cierre total, conexión roscada. Para agua fría y caliente.",
+          "precio": 85,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "pl3",
+          "nombre": "Cemento para PVC 235ml",
+          "descripcion": "Pegamento de secado rápido para uniones de tubería PVC. Rinde aprox. 50 uniones 1/2\".",
+          "precio": 55,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "pl4",
+          "nombre": "Kit reparación tubería (cinta teflón + llave)",
+          "descripcion": "Cinta teflón de 12m + llave multiusos. Soluciona fugas menores en casa.",
+          "precio": 48,
+          "moneda": "MXN",
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "electrico",
+      "nombre": "Material Eléctrico",
+      "emoji": "⚡",
+      "productos": [
+        {
+          "id": "e1",
+          "nombre": "Cable calibre 12 (metro)",
+          "descripcion": "Cable THHW-LS calibre 12 AWG, aprobado CFE. Venta por metro. Colores: blanco, negro, verde.",
+          "precio": 18,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "e2",
+          "nombre": "Contacto doble con placa (Leviton)",
+          "descripcion": "Contacto polarizado 15A/125V con placa incluida. Compatible con todas las instalaciones.",
+          "precio": 65,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "e3",
+          "nombre": "Foco LED 12W (paquete 4 pzas)",
+          "descripcion": "Focos LED luz fría 6500K, base E27, vida útil 25,000 horas. Ahorra hasta 80% de energía.",
+          "precio": 140,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "e4",
+          "nombre": "Multicontacto 5 tomas con protección",
+          "descripcion": "Regleta con 5 contactos, interruptor y protector contra sobrecarga. Cable 1.8m.",
+          "precio": 185,
+          "moneda": "MXN",
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "pintura",
+      "nombre": "Pintura y Acabados",
+      "emoji": "🎨",
+      "productos": [
+        {
+          "id": "p1",
+          "nombre": "Pintura vinílica blanca 19L",
+          "descripcion": "Pintura para interior/exterior, alto rendimiento (hasta 40m² por cubeta). Base agua, fácil limpieza.",
+          "precio": 520,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "p2",
+          "nombre": "Pintura esmalte colores 1L",
+          "descripcion": "Esmalte brillante para metal y madera. Disponible en 12 colores. Secado rápido 2hrs.",
+          "precio": 95,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "p3",
+          "nombre": "Rodillo de pintura 9\" con charola",
+          "descripcion": "Set rodillo felpa 3/8\" + charola plástica. Ideal para superficies lisas y semitexturizadas.",
+          "precio": 75,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "p4",
+          "nombre": "Masilla para pared 1kg",
+          "descripcion": "Pasta para resanar grietas y hoyos en muros de yeso o concreto. Lista para usar.",
+          "precio": 42,
+          "moneda": "MXN",
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "fijacion",
+      "nombre": "Tornillos y Fijación",
+      "emoji": "🔩",
+      "productos": [
+        {
+          "id": "f1",
+          "nombre": "Taquetes Fisher 6mm (caja 100 pzas)",
+          "descripcion": "Taquetes plásticos de nylon para fijación en concreto y tablaroca. Con tornillo incluido.",
+          "precio": 55,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "f2",
+          "nombre": "Tornillos para madera 1\" (bolsa 100 pzas)",
+          "descripcion": "Tornillos zincados cabeza plana, ideal para muebles y estructuras de madera.",
+          "precio": 38,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "f3",
+          "nombre": "Clavos 2.5\" (kilo)",
+          "descripcion": "Clavos de acero brillante para construcción y carpintería. 1 kg aprox. 200 piezas.",
+          "precio": 32,
+          "moneda": "MXN",
+          "disponible": true
+        },
+        {
+          "id": "f4",
+          "nombre": "Silicón transparente 280ml",
+          "descripcion": "Sellador de silicón neutro para vidrio, cerámica y metal. Resistente al agua y temperatura.",
+          "precio": 65,
+          "moneda": "MXN",
+          "disponible": true
+        }
+      ]
+    }
+  ],
+  "promociones": [
+    {
+      "id": "promo1",
+      "nombre": "2x1 en focos LED",
+      "descripcion": "Lleva 2 paquetes de focos LED y el segundo va al 50%. ¡Ahorra más!",
+      "aplica_en": ["e3"],
+      "activa": true
+    },
+    {
+      "id": "promo2",
+      "nombre": "Kit pintura completo",
+      "descripcion": "Cubeta de pintura + rodillo + masilla por solo $610 MXN (ahorra $122).",
+      "aplica_en": ["p1", "p3", "p4"],
+      "activa": true
+    }
+  ]
+}
